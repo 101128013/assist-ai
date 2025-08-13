@@ -1,0 +1,6 @@
+
+{
+  "name": "Bite AI",
+  "description": "An interactive AI code assistant. Get suggestions for chat sessions about your code's quality, performance, and security.",
+  "requestFramePermissions": []
+}
